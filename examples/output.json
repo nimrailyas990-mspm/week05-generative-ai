@@ -1,0 +1,28 @@
+{
+  "note": "Example of the output format only. Run `python -m llm_app.main` with Ollama running to regenerate this file with your model's real results.",
+  "metrics": {
+    "classification_accuracy": null,
+    "valid_output_rate": null,
+    "mean_latency_seconds": null,
+    "total_model_calls": null
+  },
+  "runs": [
+    {
+      "claim_id": "C001",
+      "ok": true,
+      "result": {
+        "claim_type": "vehicle",
+        "priority": "medium",
+        "summary": "Car rear-ended at a traffic signal; rear bumper damaged.",
+        "missing_information": ["Police report", "Photos of damage", "Repair estimate"],
+        "needs_human_review": true,
+        "rationale": "Vehicle collision described; supporting evidence not provided."
+      },
+      "termination_reason": "valid_output",
+      "model_calls": 1,
+      "validation_failures": 0,
+      "total_latency_seconds": null,
+      "errors": []
+    }
+  ]
+}
